@@ -300,19 +300,7 @@ A positive net means more recorded trips began than ended at the station during 
 
 Using a real, documented bike-share dataset, the cleaning log records every problem found with counts, actions and reasons, and no record was deleted. Problem 1 shows that casual riders are concentrated on weekends and at midday and ride longer on average. Problem 2 shows that station imbalances in this week are modest, and identifies ten stations to monitor. All totals were reconciled against the cleaned collection, and the conclusions are limited by the one-week scope and by trips without station information.
 
-## 14. Evidence screenshots (in `evidence/`)
-
-1. `01_source_page.png`, `02_licence_page.png`: Divvy system-data page and Data License Agreement
-2. `03_import_count.png`: `trips` with 128,843 documents
-3. `04_missing_and_duplicates.png`: counts 128843, 24005, 25375, 79 and the empty duplicate check
-4. `05_duration_buckets.png`: 249, 2514, 126006, 74
-5. `06_dst_check.png`: negative trips on 2026-11-01 and the hour check (93.325 and 3567.257)
-6. `07_clean_types_whitespace.png`: type checks and whitespace 688 to 0, 693 to 0
-7. `08_clark_st_lake_st.png`: one name with two IDs (283 and 35)
-8. `09_problem1_outputs.png`: Queries 1.1, 1.2, 1.3
-9. `10_problem2_outputs.png`: Query 2.1 and Query 2.2
-
-## 15. Requirement checklist
+## 14. Requirement checklist
 
 | Requirement from the assignment | Where covered |
 |---|---|
